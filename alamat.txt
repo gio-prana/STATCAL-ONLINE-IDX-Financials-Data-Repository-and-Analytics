@@ -1,0 +1,11 @@
+cd /d "D:\GITHUB UNTUK 1000 PAPER SCOPUS\Aplikasi Streamlit Data Keuangan Perusahaan Perbankan IDX"
+
+pip install -r requirements.txt
+
+python -m streamlit run main.py
+
+
+python -m pip install -r requirements.txt
+
+git commit -m "first commit"
+git pull -u origin master
